@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <title>Fotogalerie | Skauting</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<nav>
+    <ul>
+            <li><a href="index.html">Úvod</a></li>
+            <li>
+                <a href="#">O skautingu</a>
+            <ul>
+                <li><a href="index.html#co-je-skauting">Co je skauting</a></li>
+                <li><a href="index.html#skautske-hodnoty">Skautské hodnoty</a></li>
+                <li><a href="index.html#vypravy-a-tabory">Výpravy a tábory</a></li>
+            </ul>
+            </li>
+            <li><a href="galerie.html">Fotogalerie</a></li>
+            <li><a href="video.html">Video</a></li>
+            <li><a href="statistika.html">Statistiky</a></li>
+            <li><a href="registrace.html">Registrace</a></li>
+            <li><a href="kontakt.html">Kontakt</a></li>
+        </ul>
+</nav>
+<main>  
+    <h1>Registrační formulář</h1>
+    <form class="registrace">
+        <label for="jmeno">Jméno:</label>
+        <input type="text" id="jmeno" name="jmeno" required>
+        <label for="prijmeni">Příjmení:</label>
+        <input type="text" id="prijmeni" name="prijmeni" required>
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required>
+        <label for="telefon">Telefon:</label>
+        <input type="tel" id="telefon" name="telefon">
+        <label for="skupina">Skupina:</label>
+        <select id="skupina" name="skupina" required>
+            <option value="vlcata">Vlčata a světlušky</option>
+            <option value="skauti">Skauti a skautky</option>
+            <option value="roveri">Roveři a rangers</option>
+        </select>
+        <label for="datum_narozeni">Datum narození:</label>
+        <input type="date" id="datum_narozeni" name="datum_narozeni">
+        <label for="souhlas_s_podminkami">Souhlasím se zpracováním osobních údajů.</label>
+        <input type="checkbox" id="souhlas_s_podminkami" name="souhlas_s_podminkami" required>
+        <button type="submit">Odeslat registraci</button>
+    </form>
+</main> 
+</body>
+</html>
+ 

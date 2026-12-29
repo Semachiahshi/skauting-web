@@ -1,0 +1,262 @@
+body {
+    background-color: #FAFAF5;
+    color: #203B2D;
+    font-family: Arial;
+}
+h1 {
+    color: #536B45;
+    font-size: 36px;
+    text-align: center;
+}
+h2 {
+    color: #536B45;
+    font-size: 28px;
+    text-align: center;
+}
+p {
+    font-size: 18px;
+    max-width: 800px;
+    line-height: 1.6;
+    margin: auto;
+}
+.citat {
+    background-color: #E9E5D8;
+    padding: 20px;
+    max-width: 800px;
+    margin: 30px auto;
+    border-radius: 10px;
+    transition: background-color 0.3s;
+    box-shadow: 2px 4px 8px rgba(0,0,0,0.15);
+}
+.citat:hover {
+    background-color: #536B45;
+}
+nav {
+    background-color: #203B2D;
+    text-align: center;
+    padding: 15px;
+}
+nav ul{
+    list-style: none;
+    padding: 0;
+}
+nav li {
+    display: inline-block;
+    margin: 0 15px;
+}
+nav a {
+    color: white;
+    text-decoration: none;
+    transition:color 0.3s;
+}
+nav a:hover {
+    color: #E9E5D8;
+}
+nav ul li ul {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0; 
+    background-color: #203B2D;
+    min-width: 180px;
+    padding: 10px;
+    text-align: left;
+    border-radius: 6px;
+}
+nav ul li:hover ul {
+    display: block;
+}
+nav ul li:focus-within ul {
+    display: block;
+}
+nav ul li {
+    position: relative;
+}
+nav ul li ul li {
+    display: block; 
+    margin: 0;
+    padding: 10px;
+} 
+.galerie {
+    list-style: none;
+    padding: 0;
+}
+
+.galerie li {
+    display: inline-block;
+    margin: 10px;
+}
+
+.galerie img {
+    border-radius: 8px;
+    box-shadow: 2px 4px 8px rgba(0,0,0,0.15);
+    transition: transform 0.3s;
+    width: 300px;
+    max-width: 100%;
+} 
+
+.galerie img:hover {
+    transform: scale(1.05);
+}
+
+@media (max-width: 600px) {
+    .galerie li {
+        display: block;
+    }
+}
+#lightbox {
+    display: none;
+    position: fixed;
+    top: 0; /* horní okraj */
+    left: 0; /* levý okraj */
+    width: 100%; /* celá šířka */
+    height: 100%; /* celá výška */
+    background-color: rgba(0, 0, 0, 0.8); 
+    justify-content: center; /* zarovná obsah na střed vodorovně */
+    align-items: center; /* zarovná obsah na střed svisle */
+    padding: 0;
+    margin: 0;
+    border-radius: 0;
+    box-shadow: none;
+    transition: none;
+    max-width: none;
+}
+#lightbox-img {
+    max-width: 90%;
+    max-height: 90%;
+}
+#lightbox button {
+    position: absolute;
+    top: 20px;
+    right: 30px;
+    font-size: 40px;
+    background: none;
+    border: none;
+    color: white;
+    cursor: pointer;    
+}
+#lightbox:hover {
+    background-color: rgba(0, 0, 0, 0.8);
+}
+video {
+    max-width: 800px;
+    width: 100%;
+    margin: 20px auto;
+    display: block;
+}
+table {
+    border-collapse: collapse;
+    width: 100%;
+    max-width: 800px;
+    border: 1px solid #203B2D;
+    margin: 20px auto;
+}
+th, td {
+    border: 1px solid #203B2D;
+    padding: 12px;
+}
+th {
+    background-color: #203B2D;
+    color: white;
+    text-align: left;
+}
+tbody tr:hover {
+    background-color: #E9E5D8;
+}
+
+table img {
+    width: 100px;
+    border-radius: 6px;
+}
+.graf {
+    display: flex;
+    list-style: none;
+    padding: 0;
+    gap: 30px;
+    align-items: flex-end;
+}
+.graf li {
+    text-align: center;
+}
+.graf li div {
+    width: 60px;
+    height: 150px;
+    background-color: #536B45;
+    padding: 0;
+    margin: 0;
+    max-width: none;
+    border-radius: 0;
+    box-shadow: none;
+}
+.sloupec-2018 {
+    height: 140px;
+}
+.sloupec-2022 {
+    height: 149px;
+}
+.sloupec-2024 {
+    height: 152px;
+}
+.registrace {
+    max-width: 600px;
+    margin: 30px auto;
+    padding: 20px;
+    background-color: #E9E5D8;
+    border-radius: 10px;
+}
+.registrace input,
+.registrace select {
+    width: 90%;
+    padding: 10px;
+    margin: 8px 0;
+    font-size: 16px;
+    border-radius: 6px;
+    border: 1px solid #536B45;
+}
+.registrace label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+.registrace button {
+    background-color: #203B2D;
+    color: white;
+    padding: 12px 24px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+.registrace button:hover {
+    background-color: #536B45;
+}
+.mapa {
+    width: 100%;
+    max-width: 600px;
+    height: 450px;
+    border: 0;
+}
+@media (max-width: 600px) {
+    nav li {
+    display: block;
+    margin: 10px 0;
+}
+.registrace {
+    width: 90%;
+    padding: 15px;
+}
+.graf {
+    gap: 15px;
+    justify-content: center;
+}
+}
+.tabulka-container {
+    overflow-x: auto;
+}
+img {
+    max-width: 100%;
+    height: auto;
+}
+nav a:focus {
+    color: #E9E5D8;
+    outline: 2px solid #E9E5D8;
+}
